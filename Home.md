@@ -2,6 +2,6 @@
 
 Goal : A proof-of-concept MCP server that enriches LLM prompts with French geospatial context (geocoding, altitude, cadastre, urban planning, administrative boundaries) by querying the IGN Géoplateforme APIs.
 
-## 0.9.0 Additional metadata
+## v0.9.x Additional metadata
 
 - [x] [#5](https://github.com/ignfab/geocontext/issues/5) Integrate https://github.com/ignfab/gpf-schema-store to enrich the WFS FeatureType description and enhance FeatureType search
