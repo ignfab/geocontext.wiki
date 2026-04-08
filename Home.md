@@ -13,4 +13,4 @@ Goal : A proof-of-concept MCP server that enriches LLM prompts with French geosp
 The goal of this version is to refactor the original tools to minimize the possibility of error on the client side.  
 The main idea is to provide tools which prevent LLM models from making mistake. A nice challenge ;)
 
-- [ ] Refactor `gpf_wfs_get_features`. This is the most complex tool and is currently hard to use by a model.
+- [ ] [#33](https://github.com/ignfab/geocontext/issues/33) Refactor `gpf_wfs_get_features`. This is the most complex tool and is currently hard to use by a model.
