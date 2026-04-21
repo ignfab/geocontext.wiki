@@ -17,4 +17,7 @@ The main idea is to provide tools which prevent LLM models from making mistake. 
 
 ## v0.11.x Integrate the new version of gpf-schema-store
 
+gpf-schema-store will evolve to produce OGC API Features schema. The metadata content will be enriched.
+
 - Adapt to new metadata model
+- Implement new features based on these metadata
