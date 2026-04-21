@@ -14,3 +14,7 @@ The goal of this version is to refactor the original tools to minimize the possi
 The main idea is to provide tools which prevent LLM models from making mistake. A nice challenge ;)
 
 - [ ] [#33](https://github.com/ignfab/geocontext/issues/33) Refactor `gpf_wfs_get_features`. This is the most complex tool and is currently hard to use by a model.
+
+## v0.11.x Integrate the new version of gpf-schema-store
+
+- Adapt to new metadata model
